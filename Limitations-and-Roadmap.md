@@ -2,11 +2,11 @@
 
 ## Current limitations
 
-- Dataset has 30 hand-written messages, with only six validation rows.
+- The dataset has 30 handwritten messages, with only six validation rows.
 - No separate held-out test set, k-fold evaluation, confidence calibration, or repeated-seed analysis.
 - No model-serving endpoint, database, monitoring/telemetry pipeline, or production security controls.
 - The notebook and Python script run on their own; neither is packaged as a deployable service.
-- Despite the archive name, **no pre-training or mid-training implementation** is included.
+
 
 ## Optional future work (not implemented)
 
