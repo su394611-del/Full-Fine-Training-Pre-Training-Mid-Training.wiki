@@ -16,8 +16,4 @@ The repository teaches practical Hugging Face sequence classification with a sma
 
 Python · PyTorch · `transformers` · `datasets` · `scikit-learn` · `numpy` · `pandas` · Jupyter/Colab.
 
-## Out of scope
-
-The code does not implement raw text pre-training, intermediate language-model training, SFT of a generative language model, LoRA/QLoRA, deployed REST APIs, distributed training, customer database ingestion, or real-time monitoring. They are not shown as implemented components.
-
 See [limitations](Limitations-and-Roadmap) for safe next steps.
