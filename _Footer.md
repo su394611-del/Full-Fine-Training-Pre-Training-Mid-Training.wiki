@@ -1,2 +1,2 @@
 ---
-DistilBERT Fine-Tuning Demo · PyTorch · Hugging Face Transformers · [Home](Home) · [HLD](Architecture-HLD) · [LLD](Architecture-LLD)
+DistilBERT Fine-Tuning Demo · PyTorch · Hugging Face Transformers · [Home](Home) · [HLD](Architecture-HLD) · [LLD](Architecture-LLD).This project is licensed under the Apache License, Version 2.0.© 2026 Sudhanshu Shukla · Licensed under the Apache License, Version 2.0.
