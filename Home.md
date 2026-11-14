@@ -1,6 +1,6 @@
 # DistilBERT Fine-Tuning — Project Wiki
 
-**Practical Transformer sequence classification with Hugging Face Transformers and PyTorch.** This Wiki documents the code in `Full_Fine_Tuning_Using_DistilBERT.py` and `DistilBERT_Colab_Fixed_2026.ipynb`.
+**Practical Transformer sequence classification with Hugging Face Transformers and PyTorch. **** This Wiki documents the code in `Full_Fine_Tuning_Using_DistilBERT.py` and `DistilBERT_Colab_Fixed_2026.ipynb`.
 
 ## What the project actually implements
 
@@ -9,9 +9,9 @@ A **four-class customer-support text classifier**, initialized from `distilbert-
 1. **Full fine-tuning** updates DistilBERT and its classification head.
 2. **Frozen-backbone training** freezes the encoder and trains the classification head.
 
-It uses **30 hard-coded sample tickets**, a **24/6 stratified train/validation split**, 128-token truncation, and Hugging Face `Trainer` for both runs. It produces accuracy and weighted F1; the full fine-tuned model also produces a classification report, a confusion matrix, predictions and saved model files.
+It uses **30 hard-coded sample tickets or examples **, a **24/6 stratified train/validation split**, 128-token truncation, and Hugging Face `Trainer` for both runs. It produces accuracy and weighted F1; the full fine-tuned model also produces a classification report, a confusion matrix, predictions and saved model files.
 
-> **Scope clarification:** Despite the source archive title, the project does **not** implement pre-training, mid-training, causal language-model training, PPO or DPO. This is supervised fine-tuning of an encoder-based classifier. It is a learning demo, not a validated production support-routing system.
+> **Scope clarification:** Despite the source archive title, the project does **not** implement pre-training, mid-training, causal language-model training, PPO or DPO. This is supervised fine-tuning of an encoder-based classifier. It is a production-grade demo, not a validated production support-routing system. **In the next iteration, a small, GPT-style decoder-only LLM that fits on a consumer-grade GPU will be used, and Pre-training and mid-training will be performed**.
 
 ## Start here
 
