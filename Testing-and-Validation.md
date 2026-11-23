@@ -1,22 +1,19 @@
 # Testing and validation
 
-## Checks performed during packaging
+## Verified checks
 
 - Original Python script compiles and parses successfully.
 - Notebook JSON conforms to nbformat 4 and every code cell parses as Python.
-- All original uploaded files are retained (the README under `original/README.md`).
 - Wiki Markdown page references resolve to existing Wiki pages.
-- Mermaid source files have matching code blocks embedded in the documentation.
-- All output ZIP files pass archive integrity checks.
+- Both Python training paths, checkpoint saving, and evaluation completed on CPU using a small local DistilBERT checkpoint.
 
 ## Not tested
 
-- Hugging Face model download or loading.
-- End-to-end training/evaluation, actual metric values and generated checkpoints.
+- Download and training with the full `distilbert-base-uncased` checkpoint.
 - CUDA mixed precision and GPU memory consumption.
 - Execution against every pinned or future version of Transformers.
 
-**No production accuracy or speed claims** should be inferred from syntactic/static validation.
+The local checkpoint run verifies code paths. Its metrics do not establish production accuracy or speed.
 
 ## Suggested reproducible test plan
 

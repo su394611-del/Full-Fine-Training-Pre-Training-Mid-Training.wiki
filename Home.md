@@ -9,7 +9,7 @@ A **four-class customer-support text classifier**, initialized from `distilbert-
 1. **Full fine-tuning** updates DistilBERT and its classification head.
 2. **Frozen-backbone training** freezes the encoder and trains the classification head.
 
-It uses **30 hard-coded sample tickets or examples **, a **24/6 stratified train/validation split**, 128-token truncation, and Hugging Face `Trainer` for both runs. It produces accuracy and weighted F1; the full fine-tuned model also produces a classification report, a confusion matrix, predictions and saved model files.
+It uses **30 labeled sample tickets**, a **24/6 stratified train/validation split**, 128-token truncation, and Hugging Face `Trainer` for both runs. It produces accuracy and weighted F1; the full fine-tuned model also produces a classification report, a confusion matrix, predictions and saved model files.
 
 > **Scope clarification:** Despite the source archive title, the project does **not** implement pre-training, mid-training, causal language-model training, PPO or DPO. This is supervised fine-tuning of an encoder-based classifier. It is a production-grade demo, not a validated production support-routing system. **In the next iteration, a small, GPT-style decoder-only LLM that fits on a consumer-grade GPU will be used, and Pre-training and mid-training will be performed**.
 
@@ -52,8 +52,8 @@ flowchart TD
 - `Full_Fine_Tuning_Using_DistilBERT.py`: original Python implementation (unchanged)
 - `Full_Fine_Tuning_Using_DistilBERT.ipynb`: original Jupyter notebook (unchanged)
 - `requirements.txt`: original dependency list (unchanged; contains extras for unrelated workflows)
-- `original/README.md`: unchanged upstream README
-- `wiki/*.md`: these GitHub Wiki pages
-- `docs/mermaid/*.mmd`: editable Mermaid sources
+- `README.md`: setup and usage
+- `docs/`: GitHub Pages source
+- Mermaid diagrams are embedded in the separate GitHub Wiki
 
 The Wiki is technical documentation; it does not contain a trained model or benchmark results.
