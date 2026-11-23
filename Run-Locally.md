@@ -3,7 +3,7 @@
 From the extracted project directory:
 
 ```powershell
-python -m pip install -r requirements-classifier.txt
+python -m pip install -r requirements.txt
 python Full_Fine_Tuning_Using_DistilBERT.py
 ```
 

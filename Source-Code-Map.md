@@ -12,8 +12,8 @@
 | Inference | `classify_query` plus five example support tickets |
 | Frozen experiment | Second pretrained model, `requires_grad=False` on encoder, separate Trainer |
 
-The original source script and notebook are intentionally left unchanged in the complete package. `original/README.md` retains the previously uploaded README for provenance.
+The classifier is available as `Full_Fine_Tuning_Using_DistilBERT.py` and `Full_Fine_Tuning_Using_DistilBERT.ipynb` in the code repository.
 
 ## Mermaid diagrams
 
-Editable `.mmd` files live under `docs/mermaid` in the code repository. The relevant code blocks are embedded in this Wiki's HLD, LLD, and topic pages so GitHub renders them without external asset hosting.
+The architecture and topic pages contain the Mermaid source blocks.

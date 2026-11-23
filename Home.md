@@ -1,6 +1,6 @@
 # DistilBERT Fine-Tuning — Project Wiki
 
-**Practical Transformer sequence classification with Hugging Face Transformers and PyTorch. **** This Wiki documents the code in `Full_Fine_Tuning_Using_DistilBERT.py` and `DistilBERT_Colab_Fixed_2026.ipynb`.
+**Practical Transformer sequence classification with Hugging Face Transformers and PyTorch.** This Wiki documents the code in `Full_Fine_Tuning_Using_DistilBERT.py` and `Full_Fine_Tuning_Using_DistilBERT.ipynb`.
 
 ## What the project actually implements
 
@@ -50,9 +50,8 @@ flowchart TD
 ## Project files
 
 - `Full_Fine_Tuning_Using_DistilBERT.py`: original Python implementation (unchanged)
-- `DistilBERT_Colab_Fixed_2026.ipynb`: original Jupyter notebook (unchanged)
+- `Full_Fine_Tuning_Using_DistilBERT.ipynb`: original Jupyter notebook (unchanged)
 - `requirements.txt`: original dependency list (unchanged; contains extras for unrelated workflows)
-- `requirements-classifier.txt`: focused dependencies for this example
 - `original/README.md`: unchanged upstream README
 - `wiki/*.md`: these GitHub Wiki pages
 - `docs/mermaid/*.mmd`: editable Mermaid sources

@@ -14,13 +14,13 @@ Python **3.11 or 3.12** is a sensible starting point. A GPU is optional. The ini
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install -r requirements-classifier.txt
+python -m pip install -r requirements.txt
 python -m pip check
 ```
 
 On Linux/macOS, activate with `source .venv/bin/activate` instead.
 
-The uploaded `requirements.txt` is **preserved unchanged** for provenance. It includes `peft`, `trl`, and `bitsandbytes`, which are not imported by this DistilBERT classifier, so `requirements-classifier.txt` is preferable for this application.
+The checked-in `requirements.txt` is shared with the alignment example. The classifier uses PyTorch, Transformers, Datasets, Accelerate, scikit-learn and pandas.
 
 For a CUDA-enabled PyTorch wheel, use the official selector at https://pytorch.org/get-started/locally/ rather than assuming a generic `pip install torch` will provide GPU support.
 

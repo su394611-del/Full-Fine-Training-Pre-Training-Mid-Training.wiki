@@ -1,19 +1,15 @@
 # Jupyter notebook and Google Colab
 
-The **actual notebook filename** in the uploaded ZIP is:
-
-`DistilBERT_Colab_Fixed_2026.ipynb`
-
-The original README refers to a differently named `.ipynb` file that is not present. This Wiki and the new root README correct that mismatch.
+Use [`Full_Fine_Tuning_Using_DistilBERT.ipynb`](https://github.com/su394611-del/Full-Fine-Training-Pre-Training-Mid-Training/blob/main/Full_Fine_Tuning_Using_DistilBERT.ipynb).
 
 ## Start locally
 
 ```powershell
-python -m pip install -r requirements-classifier.txt
+python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-Open `DistilBERT_Colab_Fixed_2026.ipynb`, select the right kernel, and run cells **sequentially**. Later code relies on earlier variables.
+Open `Full_Fine_Tuning_Using_DistilBERT.ipynb`, select the right kernel, and run cells **sequentially**. Later code relies on earlier variables.
 
 ## Colab
 
